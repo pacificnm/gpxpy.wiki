@@ -1,19 +1,16 @@
 # GPX Py – Folder Structure
+GPX Py – Folder Structure
 
-## Media Storage
-media/
-└── <Artist>/
-    └── <Album>/
-        ├── artwork/
-        │   └── cover.jpg
-        ├── tracks/
-        │   └── song-name.mp3
-        └── gpx/
-            └── song-name.gpx
+Media Storage Structure:
+`media/`
+`└── <Artist>/`
+    `└── <Album>/`
+        `├── artwork/`
+        `│   └── cover.jpg       # Extracted from ID3`
+        `├── tracks/`
+        `│   └── song-title.mp3  # MP3 uploaded by user`
+        `└── gpx/`
+            `└── song-title.gpx  # Tab file uploaded separately`
 
-## Django Project
-gpxpy/
-├── gpxpy/             # Main project settings
-├── tabs/              # App for all music-related features
-├── templates/
-└── static/
+
+
