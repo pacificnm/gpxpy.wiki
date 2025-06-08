@@ -1,5 +1,5 @@
 # 🎸 Welcome to GPX Py
-## GPX Py is a Django-based web app for organizing and practicing guitar tabs synced with MP3 playback. This wiki documents the architecture, folder structure, database, routes, and setup details of the project.
+GPX Py is a Django-based web app for organizing and practicing guitar tabs synced with MP3 playback. This wiki documents the architecture, folder structure, database, routes, and setup details of the project.
 
 ## 📚 Table of Contents
 ### 📁 Folder Structure
