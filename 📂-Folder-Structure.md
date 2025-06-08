@@ -1,7 +1,6 @@
 # GPX Py – Folder Structure
-GPX Py – Folder Structure
 
-### Media Storage Structure
+## Media Storage Structure
 ```
 media/
 └── <Artist>/
@@ -14,7 +13,7 @@ media/
             └── song-title.gpx  # Tab file uploaded separately
 ```
 
-### Django Project Structure
+## Django Project Structure
 ```
 gpxpy/
 ├── gpxpy/             # Main Django project settings and URLs
