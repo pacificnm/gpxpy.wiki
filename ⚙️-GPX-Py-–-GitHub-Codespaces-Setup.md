@@ -59,4 +59,12 @@ Once Codespaces opens:
 python manage.py migrate
 python manage.py runserver 0.0.0.0:8000
 ```
+There is also a start.sh script that starts the webserver at container boot up
+```
+#!/bin/bash
+
+echo "Running Django development server on http://localhost:8000"
+python manage.py runserver 0.0.0.0:8000
+```
+
 Visit http://localhost:8000 in the Codespace browser preview.
