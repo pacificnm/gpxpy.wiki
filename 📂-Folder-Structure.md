@@ -1,5 +1,3 @@
-# GPX Py – Folder Structure
-
 ## Media Storage Structure
 ```
 media/
